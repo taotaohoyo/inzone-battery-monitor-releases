@@ -7,7 +7,11 @@ Sony INZONE Buds（WF-G700N）の**充電不良を早めに見つける**ため�
 - 取り出した時に収納前と残量を比べ、充電されていなかった側を通知
 - 充電中の残量や充電状態はイヤホンが送ってこないため、取得できない値を作って表示することはありません
 
-## ダウンロード
+## Microsoft Store 版（DockCheck）
+
+[Microsoft Store の DockCheck](https://apps.microsoft.com/detail/9P434W0CV8LQ) からもインストールできます。中身は同じアプリで、Store 版は SmartScreen の警告が出ず、更新も Store から自動で届きます。
+
+## ダウンロード（ZIP 版）
 
 [Releases](https://github.com/taotaohoyo/inzone-battery-monitor-releases/releases/latest) から `InzoneBatteryMonitor-x.y.z-win-x64.zip` をダウンロードして展開し、`InzoneBatteryMonitor.exe` を起動してください（インストール不要）。
 
